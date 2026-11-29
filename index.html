@@ -101,6 +101,13 @@
   footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--muted);font-size:.82rem}
 
 
+
+  /* intro video */
+  .video-card{padding:14px}
+  .video-card video{width:100%;display:block;border-radius:10px;background:#000;aspect-ratio:16/9}
+
+  video::cue{background:rgba(0,0,0,.72);color:#fff;font-family:Inter,system-ui,sans-serif;font-size:1rem;line-height:1.35}
+
   /* resume */
   .resume-frame{width:100%;height:1100px;border:0;border-radius:10px;background:#fff;display:block}
   .resume-img{display:none;width:100%;border-radius:10px;background:#fff}
@@ -129,6 +136,7 @@
     <a href="#top" class="logo">rayen<span>.</span>chaibi</a>
     <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <div class="links">
+      <a href="#video">Video</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
@@ -146,7 +154,8 @@
   <h1>Rayen Chaibi.<br><span class="grad">I build things that move.</span></h1>
   <p>Computer Systems Engineering student at MEDTECH in Tunis, specializing in embedded systems and robotics. I work close to the hardware: microcontrollers, control loops, sensors, and the networks that connect them.</p>
   <div class="btns">
-    <a href="#projects" class="btn primary">See my projects</a>
+    <a href="#video" class="btn primary">▶ Watch my intro</a>
+    <a href="#projects" class="btn">See my projects</a>
     <a href="mailto:rayen.chaibi@medtech.tn" class="btn">Get in touch</a>
     <a href="#resume" class="btn">View my CV</a>
   </div>
@@ -154,6 +163,16 @@
 </header>
 
 <main>
+<section id="video" class="wrap reveal">
+  <div class="head"><span class="num mono">▶</span><h2>A quick intro</h2></div>
+  <div class="card video-card">
+    <video controls playsinline preload="metadata" poster="video-poster.jpg">
+      <source src="presentation.mp4" type="video/mp4">
+      Your browser can't play this video. <a href="presentation.mp4">Download it here.</a>
+    </video>
+  </div>
+</section>
+
 <section id="about" class="wrap reveal">
   <div class="head"><span class="num mono">01.</span><h2>About me</h2></div>
   <div class="about">
