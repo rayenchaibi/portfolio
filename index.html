@@ -145,13 +145,11 @@
     <a href="#top" class="logo">rayen<span>.</span>chaibi</a>
     <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <div class="links">
-      <a href="#video">Video</a>
       <a href="#about">About</a>
-      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#resume">CV</a>
+      <a href="#experience">Experiences</a>
       <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#journey">Journey</a>
-      <a href="#resume">Resume</a>
       <a href="#letter">Letter</a>
       <a href="#contact">Contact</a>
     </div>
@@ -161,15 +159,13 @@
 <header class="hero wrap" id="top">
   <div class="hero-top">
     <div class="hero-title">
-  <div class="tag mono">// hello, world — I'm</div>
-  <h1>Rayen Chaibi.<br><span class="grad">I build things that move.</span></h1>
+  <h1>Rayen Chaibi<br><span class="grad">I build things that move.</span></h1>
     </div>
     <div class="photo"><img src="profile.jpg" alt="Rayen Chaibi" width="640" height="606"></div>
   </div>
   <p>Computer Systems Engineering student at MEDTECH in Tunis, specializing in embedded systems and robotics. I work close to the hardware: microcontrollers, control loops, sensors, and the networks that connect them.</p>
   <div class="btns">
-    <a href="#video" class="btn primary">▶ Watch my intro</a>
-    <a href="#projects" class="btn">See my projects</a>
+    <a href="#projects" class="btn primary">See my projects</a>
     <a href="mailto:rayen.chaibi@medtech.tn" class="btn">Get in touch</a>
     <a href="#resume" class="btn">View my CV</a>
   </div>
@@ -177,16 +173,6 @@
 </header>
 
 <main>
-<section id="video" class="wrap reveal">
-  <div class="head"><span class="num mono">▶</span><h2>A quick intro</h2></div>
-  <div class="card video-card">
-    <video controls playsinline preload="metadata" poster="video-poster.jpg">
-      <source src="presentation.mp4" type="video/mp4">
-      Your browser can't play this video. <a href="presentation.mp4">Download it here.</a>
-    </video>
-  </div>
-</section>
-
 <section id="about" class="wrap reveal">
   <div class="head"><span class="num mono">01.</span><h2>About me</h2></div>
   <div class="about">
@@ -205,8 +191,32 @@
   </div>
 </section>
 
+<section id="education" class="wrap reveal">
+  <div class="head"><span class="num mono">02.</span><h2>Education</h2></div>
+  <div class="card">
+    <ul class="tl">
+      <li><strong>Engineering Degree, Computer Systems Engineering</strong><span>MEDTECH (Mediterranean Institute of Technology), Tunis · 2025 — Present</span></li>
+      <li><strong>Pre-Engineering Cycle</strong><span>MEDTECH · 2023 — 2025</span></li>
+      <li><strong>Bachelor's Degree in Mathematics</strong><span>2023</span></li>
+    </ul>
+    <p style="color:var(--muted);font-size:.92rem;margin-top:18px"><strong style="color:var(--text)">Relevant coursework:</strong> Feedback Control Systems, Advanced Digital Systems, Digital Signal Processing, Computer Networks, Programming Language Design, Machine Learning, Databases</p>
+  </div>
+</section>
+
+<section id="resume" class="wrap reveal">
+  <div class="head"><span class="num mono">03.</span><h2>CV</h2></div>
+  <div class="card">
+    <div class="resume-bar">
+      <p>My full CV, all on one page.</p>
+      <a href="Rayen_Chaibi_CV.pdf" class="btn primary" download>Download PDF</a>
+    </div>
+    <iframe class="resume-frame" src="Rayen_Chaibi_CV.pdf#view=FitH&toolbar=0" title="Rayen Chaibi CV"></iframe>
+    <a href="Rayen_Chaibi_CV.pdf" target="_blank" rel="noopener"><img class="resume-img" src="cv-preview.png" alt="Rayen Chaibi CV" loading="lazy"></a>
+  </div>
+</section>
+
 <section id="experience" class="wrap reveal">
-  <div class="head"><span class="num mono">02.</span><h2>Experience</h2></div>
+  <div class="head"><span class="num mono">04.</span><h2>Experiences</h2></div>
   <div class="card xp">
     <div class="date mono">JUL — AUG 2026</div>
     <div>
@@ -219,7 +229,7 @@
 </section>
 
 <section id="projects" class="wrap reveal">
-  <div class="head"><span class="num mono">03.</span><h2>Projects</h2></div>
+  <div class="head"><span class="num mono">05.</span><h2>Projects</h2></div>
   <div class="grid">
     <article class="card proj featured">
       <div class="kind mono">Robotics · Control</div>
@@ -288,57 +298,8 @@
   </div>
 </section>
 
-<section id="skills" class="wrap reveal">
-  <div class="head"><span class="num mono">04.</span><h2>Skills</h2></div>
-  <div class="skills">
-    <div class="card"><h3>Embedded &amp; Hardware</h3><div class="chips"><span class="chip">Arduino</span><span class="chip">STM32</span><span class="chip">Raspberry Pi</span><span class="chip">GPIO / PWM</span><span class="chip">Motor drivers</span><span class="chip">Sensors</span></div></div>
-    <div class="card"><h3>Control &amp; Signals</h3><div class="chips"><span class="chip">PID</span><span class="chip">State feedback</span><span class="chip">Pole placement</span><span class="chip">Observers</span><span class="chip">ZOH discretization</span><span class="chip">DSP</span></div></div>
-    <div class="card"><h3>Programming</h3><div class="chips"><span class="chip">C</span><span class="chip">C++</span><span class="chip">Python</span><span class="chip">Rust</span><span class="chip">Java</span><span class="chip">C#</span></div></div>
-    <div class="card"><h3>Networking</h3><div class="chips"><span class="chip">TCP/IP</span><span class="chip">TCP &amp; UDP sockets</span><span class="chip">HTTP</span><span class="chip">Tailscale</span><span class="chip">Linux</span></div></div>
-    <div class="card"><h3>AI &amp; Vision</h3><div class="chips"><span class="chip">Computer vision</span><span class="chip">Vision-language models</span><span class="chip">Deep learning</span></div></div>
-    <div class="card"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">Flex / Bison</span><span class="chip">Arduino IDE</span><span class="chip">Agile / Scrum</span></div></div>
-  </div>
-</section>
-
-<section id="journey" class="wrap reveal">
-  <div class="head"><span class="num mono">05.</span><h2>Journey</h2></div>
-  <div class="two">
-    <div class="card">
-      <h3 class="sub">Education</h3>
-      <ul class="tl">
-        <li><strong>Engineering Degree, Computer Systems Engineering</strong><span>MEDTECH · 2025 — Present</span></li>
-        <li><strong>Pre-Engineering Cycle</strong><span>MEDTECH · 2023 — 2025</span></li>
-        <li><strong>Bachelor's Degree in Mathematics</strong><span>2023</span></li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3 class="sub">Competitions &amp; Certifications</h3>
-      <ul class="tl">
-        <li><strong>ISS Project, MEDTECH: 3rd Place</strong><span>2024</span></li>
-        <li><strong>Tech Revive Hackathon: 4th Place</strong><span>Competed in two editions</span></li>
-        <li><strong>TSYP14 NEXUS Technical Challenge</strong><span>Team entry: flood early-warning system</span></li>
-        <li><strong>Xtreme Coding Hackathon</strong><span>Participant</span></li>
-        <li><strong>ISC2 Cybersecurity Certification</strong><span>2024</span></li>
-        <li><strong>C# Certification</strong><span>GoMyCode</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="resume" class="wrap reveal">
-  <div class="head"><span class="num mono">06.</span><h2>Resume</h2></div>
-  <div class="card">
-    <div class="resume-bar">
-      <p>My full CV, all on one page.</p>
-      <a href="Rayen_Chaibi_CV.pdf" class="btn primary" download>Download PDF</a>
-    </div>
-    <iframe class="resume-frame" src="Rayen_Chaibi_CV.pdf#view=FitH&toolbar=0" title="Rayen Chaibi CV"></iframe>
-    <a href="Rayen_Chaibi_CV.pdf" target="_blank" rel="noopener"><img class="resume-img" src="cv-preview.png" alt="Rayen Chaibi CV" loading="lazy"></a>
-  </div>
-</section>
-
 <section id="letter" class="wrap reveal">
-  <div class="head"><span class="num mono">07.</span><h2>Motivation Letter</h2></div>
+  <div class="head"><span class="num mono">06.</span><h2>Motivation Letter</h2></div>
   <div class="card">
     <div class="resume-bar">
       <p>Application for the GPU Compiler Intern position at NVIDIA, Zurich.</p>
@@ -350,7 +311,7 @@
 </section>
 
 <section id="contact" class="wrap contact reveal">
-  <div class="tag mono">// 08. what's next</div>
+  <div class="tag mono">// 07. what's next</div>
   <h2>Let's build something.</h2>
   <p>I'm looking for internships in embedded systems, IoT and robotics. If you have a project where the code has to work with real hardware, I'd like to hear about it.</p>
   <div class="btns" style="justify-content:center">
